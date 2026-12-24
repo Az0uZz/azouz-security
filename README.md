@@ -9,6 +9,7 @@ Everything here is produced in **isolated lab environments** or on platforms tha
 | Writeup | Topic | Focus |
 |---------|-------|-------|
 | [ADCS-ESC1-ESC8-LAB](./ADCS-ESC1-ESC8-LAB/) | Active Directory Certificate Services | ESC1 & ESC8 exploitation, detection & hardening |
+| [DVWA-REDTEAM-BLUETEAM](./DVWA-REDTEAM-BLUETEAM/) | Web pentest + forensics (DVWA) | Red Team (SQLi, RCE, SUID→root) → Blue Team (pcap forensics, hardening) |
 
 ## Structure
 
@@ -16,7 +17,10 @@ Everything here is produced in **isolated lab environments** or on platforms tha
 .
 ├── README.md
 ├── .gitignore
-└── ADCS-ESC1-ESC8-LAB/      # one folder per writeup / lab
+├── ADCS-ESC1-ESC8-LAB/      # one folder per writeup / lab
+│   ├── README.md
+│   └── images/
+└── DVWA-REDTEAM-BLUETEAM/
     ├── README.md
     └── images/
 ```
