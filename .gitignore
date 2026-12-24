@@ -1,0 +1,36 @@
+# Secrets & credentials — never commit
+*.pfx
+*.pem
+*.key
+*.crt
+*.p12
+*.ccache
+*.kirbi
+*.ntds
+*.ntds.*
+*.kerberos
+hashes.txt
+creds*.txt
+*.secret
+.env
+.env.*
+
+# Loot / capture output
+loot/
+dumps/
+*.cap
+*.pcap
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
