@@ -8,7 +8,7 @@ Everything here is produced in **isolated lab environments** or on platforms tha
 
 | Writeup | Topic | Focus |
 |---------|-------|-------|
-| [adcs-esc1-esc8-lab](./adcs-esc1-esc8-lab/) | Active Directory Certificate Services | ESC1 & ESC8 exploitation, detection & hardening |
+| [ADCS-ESC1-ESC8-LAB](./ADCS-ESC1-ESC8-LAB/) | Active Directory Certificate Services | ESC1 & ESC8 exploitation, detection & hardening |
 
 ## Structure
 
@@ -16,8 +16,9 @@ Everything here is produced in **isolated lab environments** or on platforms tha
 .
 ├── README.md
 ├── .gitignore
-└── adcs-esc1-esc8-lab/      # one folder per writeup / lab
-    └── README.md
+└── ADCS-ESC1-ESC8-LAB/      # one folder per writeup / lab
+    ├── README.md
+    └── images/
 ```
 
 Each writeup lives in its own folder with a `README.md`. Images and supporting files, when present, sit next to it.

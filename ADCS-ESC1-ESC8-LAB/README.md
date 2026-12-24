@@ -130,6 +130,9 @@ ESC1 exists when a template: allows **Client Authentication**, does **not** requ
 3. *Security* tab → grant **Authenticated Users** the *Enroll* permission.
 4. Publish it in `certsrv.msc` → *Certificate Templates → New → Certificate Template to Issue*.
 
+![New certificate-template properties dialog in certtmpl.msc](images/esc1-template-properties.png)
+*Duplicating the template in `certtmpl.msc` (host/domain names redacted).*
+
 **6.2 — Detection by audit.** A fresh `certipy-ad find -vulnerable` now flags both:
 
 ```
@@ -141,6 +144,9 @@ Enrollable Principals      : CORP.LOCAL\Domain Users
 [!] Vulnerabilities
   ESC1 : Enrollee supplies subject and template allows client authentication.
 ```
+
+![Vulnerable template published in the CA's issued-templates list (certsrv.msc)](images/esc1-vulnerable-template-published.png)
+*The vulnerable template published in the CA's issued-templates list — `certsrv.msc` (CA and template names redacted).*
 
 **6.3 — Exploit.** As `lowpriv`, request a cert that forges the admin UPN in the SAN, then authenticate:
 
