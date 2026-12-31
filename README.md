@@ -8,6 +8,7 @@ I write down what I break, what I repair and what I learn. Two parts: **cybersec
 |---------|-------|-------|
 | [ADCS-ESC1-ESC8-LAB](./cybersecurity/ADCS-ESC1-ESC8-LAB/) | Active Directory Certificate Services | ESC1 & ESC8 exploitation, detection & hardening |
 | [DVWA-REDTEAM-BLUETEAM](./cybersecurity/DVWA-REDTEAM-BLUETEAM/) | Web pentest + forensics (DVWA) | Red Team (SQLi, RCE, SUID→root) → Blue Team (pcap forensics, hardening) |
+| [ENTERPRISE-NETWORK-SECURITY-HOMELAB](./cybersecurity/ENTERPRISE-NETWORK-SECURITY-HOMELAB/) | GNS3 network + FortiGate + AD / AD CS | Segmented enterprise lab: VLANs, NGFW policy matrix, real AD bridged behind the firewall, attack→detect→harden |
 
 ## 🔧 [Troubleshooting](./troubleshooting/)
 
@@ -21,7 +22,8 @@ I write down what I break, what I repair and what I learn. Two parts: **cybersec
 .
 ├── cybersecurity/          # one folder per lab
 │   ├── ADCS-ESC1-ESC8-LAB/
-│   └── DVWA-REDTEAM-BLUETEAM/
+│   ├── DVWA-REDTEAM-BLUETEAM/
+│   └── ENTERPRISE-NETWORK-SECURITY-HOMELAB/
 └── troubleshooting/        # one folder per case
     ├── TEMPLATE.md
     └── windows-boot-acpi-sys-missing/
